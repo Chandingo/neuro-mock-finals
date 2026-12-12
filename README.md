@@ -8,7 +8,7 @@ Site: https://chandingo.github.io/neuro-mock-finals/
 |---|---|---|
 | 1 | Ready | [practice-final-1/](practice-final-1/) |
 | 2 | Ready | [practice-final-2/](practice-final-2/) |
-| 3 | Currently building | — |
+| 3 | Ready | [practice-final-3/](practice-final-3/) |
 | 4 | Currently building | — |
 | 5 | Currently building | — |
 | 6 | Currently building | — |
