@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
+<script>(function(){try{var t=localStorage.getItem("nmf.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <title>Final · Practice Final #6</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
@@ -38,6 +39,7 @@ button:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-
 .bar-in{max-width:1180px;margin:0 auto;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
 .brand{display:flex;flex-direction:column;min-width:0;margin-right:auto}
 .home{font:500 12px "IBM Plex Sans",sans-serif;color:var(--muted);text-decoration:none;margin-bottom:2px}.home:hover{text-decoration:underline}
+.theme-btn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:4px 11px;font:500 12px "IBM Plex Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}.theme-btn:hover{color:var(--ink);border-color:var(--accent)}
 .brand b{font-weight:600;font-size:16px;letter-spacing:.01em}
 .brand span{color:var(--muted);font-size:12.5px}
 .sub-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
@@ -189,6 +191,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-spac
 <header class="bar"><div class="bar-in">
   <div class="brand"><a class="home" href="../">← All practice finals</a><b id="brand-title">Final · Practice Final #6</b><span class="sub-row"><span id="sub"></span><span class="badge" id="badge" hidden></span></span></div>
   <div class="meters">
+    <button type="button" class="theme-btn" id="theme-btn">Dark mode</button>
     <div id="modebox"><span class="seg-l">Feedback</span><span class="seg" role="group" aria-label="When to show answers"><button type="button" id="mode-imm" aria-pressed="true">Immediate</button><button type="button" id="mode-end" aria-pressed="false">At end</button></span></div>
     <div class="meter"><small id="m-ans-l">Answered</small><span class="mono" id="m-ans">0 / 97</span></div>
     <button class="meter clock" type="button" id="m-clock" title="Show or hide the clock"><small id="m-time-l">Untimed</small><span class="mono" id="m-time">0:00</span></button>
@@ -652,5 +655,6 @@ render();
 })();
 </script>
 
+<script>(function(){var r=document.documentElement,b=document.getElementById("theme-btn");function cur(){return r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}function paint(){var d=cur()==="dark";b.textContent=d?"Light mode":"Dark mode";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode")}b.onclick=function(){var n=cur()==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("nmf.theme",n)}catch(e){}paint()};matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paint);paint()})();</script>
 </body>
 </html>
