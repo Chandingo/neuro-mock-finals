@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<script>(function(){try{var t=localStorage.getItem("nmf.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+<script>(function(){try{var t=localStorage.getItem("nmf.theme");if(["light","sepia","dim","dark","holiday"].indexOf(t)>=0)document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
 <title>Final · Practice Final #5</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
@@ -39,7 +39,16 @@ button:focus-visible,.opt:focus-visible{outline:2px solid var(--accent);outline-
 .bar-in{max-width:1180px;margin:0 auto;padding-block:10px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
 .brand{display:flex;flex-direction:column;min-width:0;margin-right:auto}
 .home{font:500 12px "IBM Plex Sans",sans-serif;color:var(--muted);text-decoration:none;margin-bottom:2px}.home:hover{text-decoration:underline}
-.theme-btn{border:1px solid var(--line);background:transparent;color:var(--muted);border-radius:999px;padding:4px 12px;font:500 12px "IBM Plex Sans",system-ui,sans-serif;cursor:pointer;white-space:nowrap}.theme-btn:hover{color:var(--ink);border-color:var(--accent)}
+.theme-pick{display:inline-flex;align-items:center;gap:6px;font:500 12px "IBM Plex Sans",system-ui,sans-serif;color:var(--muted);white-space:nowrap}.theme-pick select{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;padding:4px 10px;cursor:pointer}.theme-pick select:hover,.theme-pick select:focus-visible{border-color:var(--accent);outline:none}.theme-pick option{color:initial;background:initial}
+html:root:not([data-theme]){--bg:#dde2e6;--surface:#e9ecef;--ink:#1e2830;--muted:#52606b;--line:#c3ccd3;--accent:#1b5a83;--accent-ink:#ffffff;--accent-soft:#d0dfea;--flag:#8f5b0c;--ok:#1f6d45;--ok-soft:#d2e6d9;--bad:#a6322a;--bad-soft:#ecd6d3;--hl:#efd77a;--hl-ink:#1e2830;color-scheme:light}
+@media (prefers-color-scheme:dark){html:root:not([data-theme]){--bg:#0e141a;--surface:#151e27;--ink:#e3e9ee;--muted:#93a2ae;--line:#283541;--accent:#6db3df;--accent-ink:#0b1620;--accent-soft:#183245;--flag:#e3aa4f;--ok:#5ec48b;--ok-soft:#153424;--bad:#ef7f75;--bad-soft:#3b1d1b;--hl:#6b5a14;--hl-ink:#fff6d6;color-scheme:dark}}
+html:root[data-theme="light"]{--bg:#dde2e6;--surface:#e9ecef;--ink:#1e2830;--muted:#52606b;--line:#c3ccd3;--accent:#1b5a83;--accent-ink:#ffffff;--accent-soft:#d0dfea;--flag:#8f5b0c;--ok:#1f6d45;--ok-soft:#d2e6d9;--bad:#a6322a;--bad-soft:#ecd6d3;--hl:#efd77a;--hl-ink:#1e2830;color-scheme:light}
+html:root[data-theme="sepia"]{--bg:#e6dcc6;--surface:#efe6d2;--ink:#3a2e21;--muted:#6b5c49;--line:#d2c3a5;--accent:#8b4a1c;--accent-ink:#fffaf0;--accent-soft:#e3d0b4;--flag:#8a5600;--ok:#3f6a2c;--ok-soft:#d9e2c2;--bad:#a3372a;--bad-soft:#ecd0c3;--hl:#ecd06c;--hl-ink:#3a2e21;color-scheme:light}
+html:root[data-theme="dim"]{--bg:#1f242b;--surface:#2a3038;--ink:#cdd5dd;--muted:#8f9ba7;--line:#3a434e;--accent:#79b4dc;--accent-ink:#0f1820;--accent-soft:#2c4152;--flag:#d9a352;--ok:#6cc08f;--ok-soft:#24392d;--bad:#e8877e;--bad-soft:#45292a;--hl:#6b5a1c;--hl-ink:#fff6d6;color-scheme:dark}
+html:root[data-theme="dark"]{--bg:#0e141a;--surface:#151e27;--ink:#e3e9ee;--muted:#93a2ae;--line:#283541;--accent:#6db3df;--accent-ink:#0b1620;--accent-soft:#183245;--flag:#e3aa4f;--ok:#5ec48b;--ok-soft:#153424;--bad:#ef7f75;--bad-soft:#3b1d1b;--hl:#6b5a14;--hl-ink:#fff6d6;color-scheme:dark}
+html:root[data-theme="holiday"]{--bg:#0f2a1f;--surface:#163626;--ink:#f3efe2;--muted:#b8c6b6;--line:#2a5640;--accent:#e3b54f;--accent-ink:#1a1205;--accent-soft:#2f4a2a;--flag:#f2a35a;--ok:#86d9a1;--ok-soft:#1d4a31;--bad:#ff8f86;--bad-soft:#4f1f24;--hl:#7a5d12;--hl-ink:#fff6d6;color-scheme:dark}
+html:root[data-theme="holiday"] body{background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1.6px),radial-gradient(rgba(255,255,255,.05) 1px,transparent 1.6px);background-size:28px 28px,47px 47px;background-position:0 0,13px 19px}
+html:root[data-theme="holiday"] body::before{content:"";position:fixed;top:0;left:0;right:0;height:4px;z-index:50;pointer-events:none;background:repeating-linear-gradient(135deg,#c8102e 0 10px,#f3efe2 10px 20px,#1f7a46 20px 30px,#f3efe2 30px 40px)}
 .brand b{font-weight:600;font-size:16px;letter-spacing:.01em}
 .brand span{color:var(--muted);font-size:12.5px}
 .sub-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
@@ -191,7 +200,7 @@ td.num{font-family:var(--font-mono);font-variant-numeric:tabular-nums;white-spac
 <header class="bar"><div class="bar-in">
   <div class="brand"><a class="home" href="../">← All practice finals</a><b id="brand-title">Final · Practice Final #5</b><span class="sub-row"><span id="sub"></span><span class="badge" id="badge" hidden></span></span></div>
   <div class="meters">
-    <button type="button" class="theme-btn" id="theme-btn">Dark mode</button>
+    <label class="theme-pick">Theme <select id="theme-sel" aria-label="Color theme"><option value="system">System</option><option value="light">Soft light</option><option value="sepia">Sepia</option><option value="dim">Dim</option><option value="dark">Dark</option><option value="holiday">Holiday</option></select></label>
     <div id="modebox"><span class="seg-l">Feedback</span><span class="seg" role="group" aria-label="When to show answers"><button type="button" id="mode-imm" aria-pressed="true">Immediate</button><button type="button" id="mode-end" aria-pressed="false">At end</button></span></div>
     <div class="meter"><small id="m-ans-l">Answered</small><span class="mono" id="m-ans">0 / 97</span></div>
     <button class="meter clock" type="button" id="m-clock" title="Show or hide the clock"><small id="m-time-l">Untimed</small><span class="mono" id="m-time">0:00</span></button>
@@ -655,6 +664,6 @@ render();
 })();
 </script>
 
-<script>(function(){var r=document.documentElement,b=document.getElementById("theme-btn");function cur(){return r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")}function paint(){var d=cur()==="dark";b.textContent=d?"Light mode":"Dark mode";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode")}b.onclick=function(){var n=cur()==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("nmf.theme",n)}catch(e){}paint()};matchMedia("(prefers-color-scheme: dark)").addEventListener("change",paint);paint()})();</script>
+<script>(function(){var r=document.documentElement,s=document.getElementById("theme-sel");var t=r.getAttribute("data-theme");s.value=t||"system";if(!s.value)s.value="system";s.onchange=function(){var v=s.value;if(v==="system"){r.removeAttribute("data-theme");try{localStorage.removeItem("nmf.theme")}catch(e){}}else{r.setAttribute("data-theme",v);try{localStorage.setItem("nmf.theme",v)}catch(e){}}}})();</script>
 </body>
 </html>

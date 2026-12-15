@@ -14,6 +14,6 @@ Site: https://chandingo.github.io/neuro-mock-finals/
 | 6 | Ready | [practice-final-6/](practice-final-6/) |
 
 Answers stay in your own browser. The items were written for study, and none of them come from a faculty exam.
-Every page has a Light mode / Dark mode switch; with no choice saved it follows the system setting.
+Every page has a Theme menu (System, Soft light, Sepia, Dim, Dark, Holiday); System follows the device's light or dark setting.
 
 Built from the MS1-Neuro folder with `py scripts/build_mock_finals_site.py`.
